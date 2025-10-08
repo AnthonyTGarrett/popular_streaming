@@ -25,6 +25,7 @@ const ShowList = ({ formData }) => {
     const fetchData = async () => {
       try {
         const url = 'http://localhost:8080/api/search/filters/';
+        console.log(url);
 
         const res = await fetch(url, {
           method: 'POST',
